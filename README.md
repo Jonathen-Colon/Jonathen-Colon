@@ -115,16 +115,12 @@ My personal portfolio, project archive, and devlog—built with **Astro**, **Rea
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Jonathen-Colon&show_icons=true&theme=tokyonight&hide_border=true" alt="Jonathen's GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonathen-Colon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=Jonathen-Colon&show_icons=true&theme=tokyonight&hide_border=true" alt="Jonathen's GitHub stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonathen-Colon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jonathen-Colon&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Jonathen-Colon&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="GitHub Trophies" />
 
 </div>
 
@@ -135,9 +131,5 @@ My personal portfolio, project archive, and devlog—built with **Astro**, **Rea
 ### ☕ Support My Work
 
 [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/madestv?country.x=US&locale.x=en_US)
-
-<br/>
-
-[![Profile Views](https://visitcount.itsvg.in/api?id=Jonathen-Colon&icon=0&color=0)](https://visitcount.itsvg.in)
 
 </div>
