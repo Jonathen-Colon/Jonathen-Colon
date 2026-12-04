@@ -8,8 +8,8 @@
 [![Portfolio](https://img.shields.io/badge/joncolon.dev-111111?style=for-the-badge&logo=firefox&logoColor=FF7139)](https://joncolon.dev)
 [![Nidus](https://img.shields.io/badge/nidus.sh-0F172A?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://nidus.sh)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathen-colon-51956789/)
-[![X](https://img.shields.io/badge/@oobijohnson-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/oobijohnson)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jonathencolon)
+[![X](https://img.shields.io/badge/@oobijohnson-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/oobijon)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/jmcolon)
 [![Email](https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathen@joncolon.dev)
 
 </div>
